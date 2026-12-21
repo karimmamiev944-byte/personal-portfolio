@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "Ocean Landing",
+    "description": "Учебный проект интерфейса «Ocean Landing».",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 3,
+    "year": 2024
+  },
+  {
+    "id": 2,
+    "title": "Sunny Studio",
+    "description": "Учебный проект интерфейса «Sunny Studio».",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2025
+  },
+  {
+    "id": 3,
+    "title": "Island Travel",
+    "description": "Учебный проект интерфейса «Island Travel».",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 5,
+    "year": 2026
+  },
+  {
+    "id": 4,
+    "title": "Harbor Cafe",
+    "description": "Учебный проект интерфейса «Harbor Cafe».",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 3,
+    "year": 2024
+  },
+  {
+    "id": 5,
+    "title": "Book Market",
+    "description": "Учебный проект интерфейса «Book Market».",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 4,
+    "year": 2025
+  },
+  {
+    "id": 6,
+    "title": "Plant Shop",
+    "description": "Учебный проект интерфейса «Plant Shop».",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2026
+  },
+  {
+    "id": 7,
+    "title": "Coffee Store",
+    "description": "Учебный проект интерфейса «Coffee Store».",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 3,
+    "year": 2024
+  },
+  {
+    "id": 8,
+    "title": "Gear Store",
+    "description": "Учебный проект интерфейса «Gear Store».",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2025
+  },
+  {
+    "id": 9,
+    "title": "Task Board",
+    "description": "Учебный проект интерфейса «Task Board».",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 5,
+    "year": 2026
+  },
+  {
+    "id": 10,
+    "title": "Weather App",
+    "description": "Учебный проект интерфейса «Weather App».",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 3,
+    "year": 2024
+  },
+  {
+    "id": 11,
+    "title": "Budget Tracker",
+    "description": "Учебный проект интерфейса «Budget Tracker».",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 4,
+    "year": 2025
+  },
+  {
+    "id": 12,
+    "title": "Study Planner",
+    "description": "Учебный проект интерфейса «Study Planner».",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 5,
+    "year": 2026
+  }
+]

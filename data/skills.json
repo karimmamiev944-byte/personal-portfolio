@@ -1,0 +1,26 @@
+[
+  {
+    "name": "HTML",
+    "icon": "◈",
+    "description": "Структура страниц",
+    "level": "Базовый"
+  },
+  {
+    "name": "CSS",
+    "icon": "◉",
+    "description": "Стили и адаптивность",
+    "level": "Базовый"
+  },
+  {
+    "name": "JavaScript",
+    "icon": "◆",
+    "description": "Интерактивность",
+    "level": "Изучаю"
+  },
+  {
+    "name": "Git",
+    "icon": "⑂",
+    "description": "История изменений",
+    "level": "Изучаю"
+  }
+]
