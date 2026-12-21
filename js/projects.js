@@ -39,7 +39,13 @@ export function initProjects(projects) {
     $("counts").textContent = "Всего: " + projects.length + " · Найдено: " + found.length + " · Показано: " + visible.length;
     const list = $("project-list");
     list.replaceChildren();
-    if (!found.length) list.append(element("p", "Ничего не найдено."));
+    if (!found.length) {
+      const empty = element("div", "", "card");
+      const reset = element("button", "Сбросить фильтры");
+      reset.onclick = () => $("reset").click();
+      empty.append(element("p", "Ничего не найдено. Измените поиск или сбросьте фильтры."), reset);
+      list.append(empty);
+    }
     visible.forEach(p => {
       const node = card(p.title, p.description);
       node.prepend(cover(p));
