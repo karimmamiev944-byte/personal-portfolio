@@ -1,0 +1,31 @@
+import {element} from "./dom.js";
+export function initSlider(reviews) {
+  if (!reviews.length) return;
+  let index=0, timer;
+  const box=document.querySelector("#review-box");
+  const section=document.querySelector("#reviews");
+  const dots=element("div", "", "actions");
+  section.appendChild(dots);
+  function render() {
+    const review=reviews[index];
+    box.replaceChildren(element("h3", review.author + " · демо"), element("p", review.text), element("p", "★".repeat(review.rating)));
+    document.querySelector("#review-count").textContent=(index+1)+" / "+reviews.length;
+    dots.replaceChildren();
+    reviews.forEach((r,i) => {
+      const button=element("button", i===index ? "●" : "○");
+      button.setAttribute("aria-label", "Отзыв "+(i+1));
+      button.onclick=() => {index=i; render();};
+      dots.appendChild(button);
+    });
+  }
+  function move(step) {index=(index+step+reviews.length)%reviews.length; render();}
+  function start() {clearInterval(timer); timer=setInterval(() => move(1), 5000);}
+  function stop() {clearInterval(timer);}
+  document.querySelector("#prev").onclick=() => move(-1);
+  document.querySelector("#next").onclick=() => move(1);
+  section.addEventListener("mouseenter", stop);
+  section.addEventListener("mouseleave", start);
+  section.addEventListener("focusin", stop);
+  section.addEventListener("focusout", e => {if (!section.contains(e.relatedTarget)) start();});
+  render(); start();
+}
