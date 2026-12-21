@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карим Мамиев | Personal Portfolio</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header class="header">
+<div class="wrap bar">
+<a class="logo" href="#home"><span>⚓</span> Karim.dev</a>
+<nav id="nav" aria-label="Основная навигация">
+<a href="#about">Обо мне</a><a href="#skills">Навыки</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
+</nav>
+<button id="theme" aria-label="Переключить тему">☾</button>
+<button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">☰</button>
+</div>
+</header>
+<main>
+<section id="home" class="hero">
+<div class="wrap hero-grid">
+<div><p class="eyebrow">ЛИЧНОЕ ПОРТФОЛИО</p><h1>Карим Мамиев</h1><h2>Frontend-разработчик</h2>
+<p>Изучаю веб-разработку, создаю сайты и собираю свои проекты в портфолио.</p>
+<div class="actions"><a class="primary" href="#projects">Мои проекты</a><a class="secondary" href="#contact">Связаться</a></div></div>
+<div class="emblem"><img src="./assets/compass.svg" alt="Морской компас"><small>КУРС НА РАЗВИТИЕ</small></div>
+</div>
+</section>
+<div class="wrap">
+<section id="about"><p class="eyebrow">01 / ОБО МНЕ</p><h2>Привет, я Карим</h2><p>Я студент и начинающий frontend-разработчик. Мне интересны интерфейсы, JavaScript и создание удобных сайтов.</p><p>Город: Бишкек · Интересы: веб-разработка, дизайн, аниме.</p></section>
+<section id="skills"><p class="eyebrow">02 / НАВЫКИ</p><h2>Мои технологии</h2><div id="skills-list" class="grid"></div></section>
+<section id="education"><p class="eyebrow">03 / ОБРАЗОВАНИЕ</p><h2>Учёба</h2><div class="card"><h3>Веб-разработка</h3><p>Первый курс. Учебные проекты по HTML, CSS и JavaScript.</p></div></section>
+<section id="services"><p class="eyebrow">04 / УСЛУГИ</p><h2>Чем могу помочь</h2><div id="services-list" class="grid"></div></section>
+<section id="projects"><p class="eyebrow">05 / ПОРТФОЛИО</p><h2>Проекты</h2>
+<div class="filters">
+<label>Поиск <input id="search" placeholder="Название или технология"></label>
+<label>Категория <select id="category"><option value="all">Все</option><option value="landing">Лендинги</option><option value="shop">Магазины</option><option value="app">Приложения</option></select></label>
+<label>Технология <select id="tech"><option value="all">Все</option><option>HTML</option><option>CSS</option><option>JavaScript</option></select></label>
+<label>Сортировка <select id="sort"><option value="default">По умолчанию</option><option value="az">А–Я / A–Z</option><option value="za">Я–А / Z–A</option><option value="rating">Рейтинг</option><option value="year">Год</option></select></label>
+<label class="check"><input type="checkbox" id="favorites"> Избранное</label>
+<button id="reset">Сбросить</button></div>
+<p id="counts" aria-live="polite"></p><div id="project-list" class="grid"></div><button id="more" class="primary">Показать ещё</button></section>
+<section id="experience"><p class="eyebrow">06 / ОПЫТ</p><h2>Мой путь</h2><div class="card"><h3>Учебные проекты</h3><p>Практика вёрстки, работы с DOM, формами и загрузкой данных.</p></div></section>
+<section id="reviews"><p class="eyebrow">07 / ОТЗЫВЫ</p><h2>Отзывы</h2><div id="review-box" class="card"></div><div class="actions"><button id="prev" aria-label="Предыдущий отзыв">←</button><span id="review-count"></span><button id="next" aria-label="Следующий отзыв">→</button></div></section>
+<section id="faq"><p class="eyebrow">08 / FAQ</p><h2>Частые вопросы</h2><div id="faq-list"></div></section>
+<section id="contact"><p class="eyebrow">09 / КОНТАКТЫ</p><h2>Связаться со мной</h2>
+<form id="contact-form" novalidate>
+<label>Имя <input name="name" required></label><label>Email <input name="email" type="email" required></label>
+<label>Телефон <input name="phone" type="tel" placeholder="+996 (___) ___-___" required></label>
+<label>Услуга <select name="service" required><option value="">Выберите услугу</option></select></label>
+<label>Сообщение <textarea name="message" maxlength="500" required></textarea></label><small id="length">0 / 500</small>
+<label class="check"><input type="checkbox" name="consent"> Согласен на обработку данных</label>
+<p id="form-errors" role="alert"></p><button class="primary" type="submit">Отправить</button><p id="form-result" aria-live="polite"></p>
+</form></section>
+</div>
+</main>
+<footer><div class="wrap"><a href="#home">↑ Наверх</a><p>© Карим Мамиев · Personal Portfolio</p><a href="mailto:karimmamiev944@gmail.com">Email</a> · <a href="https://github.com/karimmamiev944-byte">GitHub</a></div></footer>
+<dialog id="project-dialog"><button id="close-dialog" aria-label="Закрыть">×</button><div id="dialog-content"></div></dialog>
+<script type="module" src="./js/main.js"></script>
+</body></html>
