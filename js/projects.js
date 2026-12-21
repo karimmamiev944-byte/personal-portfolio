@@ -6,18 +6,21 @@ export function initProjects(projects) {
   let favorites = read("portfolio-favorites", []);
   let limit = 6, timer;
   const settings = read("portfolio-filters", {});
+  function cover(project) {
+    const image = document.createElement("img");
+    image.src = new URL("../assets/" + project.category + ".svg", import.meta.url).href;
+    image.alt = "Иллюстрация категории проекта";
+    image.className = "project-image";
+    return image;
+  }
   category.value = settings.category || "all";
   tech.value = settings.tech || "all";
   sort.value = read("portfolio-sort", "default");
   fav.checked = Boolean(settings.favorites);
   function showDetails(p) {
     const content = $("dialog-content");
-    const image = document.createElement("img");
-    image.src = new URL("../assets/project.svg", import.meta.url).href;
-    image.alt = "Морская иллюстрация проекта";
-    image.className = "project-image";
     content.replaceChildren(element("h2", p.title), element("p", p.description),
-      image, element("p", p.technologies.join(" · ") + " | " + p.year));
+      cover(p), element("p", p.technologies.join(" · ") + " | " + p.year));
     $("project-dialog").showModal();
   }
   function render() {
@@ -39,6 +42,7 @@ export function initProjects(projects) {
     if (!found.length) list.append(element("p", "Ничего не найдено."));
     visible.forEach(p => {
       const node = card(p.title, p.description);
+      node.prepend(cover(p));
       node.dataset.category = p.category;
       node.append(element("span", p.technologies.join(" · "), "tag"));
       const actions = element("div", "", "actions");
