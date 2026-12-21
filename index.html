@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Карим Мамиев | Personal Portfolio</title>
 <link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./css/neon.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 <header class="header">
 <div class="wrap bar">
-<a class="logo" href="#home"><span>⚓</span> Karim.dev</a>
+<a class="logo" href="#home"><span class="logo-mark">K/</span> Karim.dev</a>
 <nav id="nav" aria-label="Основная навигация">
 <a href="#about">Обо мне</a><a href="#skills">Навыки</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
 </nav>
@@ -21,10 +22,10 @@
 <main id="main-content">
 <section id="home" class="hero">
 <div class="wrap hero-grid">
-<div><p class="eyebrow">ЛИЧНОЕ ПОРТФОЛИО</p><h1>Карим Мамиев</h1><h2>Frontend-разработчик</h2>
+<div><p class="eyebrow">PERSONAL PORTFOLIO / 01</p><h1>Карим <span>Мамиев</span></h1><h2>Frontend-разработчик</h2>
 <p>Изучаю веб-разработку, создаю сайты и собираю свои проекты в портфолио.</p>
 <div class="actions"><a class="primary" href="#projects">Мои проекты</a><a class="secondary" href="#contact">Связаться</a></div></div>
-<div class="emblem"><img src="./assets/avatar.svg" alt="Рисованный аватар в соломенной шляпе"><small>КУРС НА РАЗВИТИЕ</small></div>
+<div class="emblem"><img src="./assets/denji.jpg" alt="Дэнджи из «Человека-бензопилы»"><small>CHAINSAW MAN / 01</small></div>
 </div>
 </section>
 <div class="wrap">
@@ -57,5 +58,16 @@
 </main>
 <footer><div class="wrap"><a href="#home">↑ Наверх</a><p>© Карим Мамиев · Personal Portfolio</p><a href="mailto:karimmamiev944@gmail.com">Email</a> · <a href="https://github.com/karimmamiev944-byte">GitHub</a></div></footer>
 <dialog id="project-dialog"><button id="close-dialog" aria-label="Закрыть">×</button><div id="dialog-content"></div></dialog>
-<script type="module" src="./js/main.js"></script>
+<script>
+if (location.protocol === "file:") {
+  const script = document.createElement("script");
+  script.src = "./js/offline.js";
+  document.body.appendChild(script);
+} else {
+  const script = document.createElement("script");
+  script.type = "module";
+  script.src = "./js/main.js";
+  document.body.appendChild(script);
+}
+</script>
 </body></html>

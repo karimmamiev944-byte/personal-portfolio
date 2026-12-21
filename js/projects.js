@@ -8,8 +8,8 @@ export function initProjects(projects) {
   const settings = read("portfolio-filters", {});
   function cover(project) {
     const image = document.createElement("img");
-    image.src = new URL("../assets/" + project.category + ".svg", import.meta.url).href;
-    image.alt = "Иллюстрация категории проекта";
+    image.src = new URL("../assets/" + project.cover, import.meta.url).href;
+    image.alt = "Обложка проекта " + project.title;
     image.className = "project-image";
     return image;
   }

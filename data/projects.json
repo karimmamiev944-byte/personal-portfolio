@@ -1,9 +1,10 @@
 [
   {
     "id": 1,
-    "title": "Ocean Landing",
-    "description": "Учебный проект интерфейса «Ocean Landing».",
+    "title": "Public Safety Portal",
+    "description": "Лендинг бюро общественной безопасности с новостями и разделами отдела.",
     "category": "landing",
+    "cover": "project-01.svg",
     "technologies": [
       "HTML",
       "CSS"
@@ -13,9 +14,10 @@
   },
   {
     "id": 2,
-    "title": "Sunny Studio",
-    "description": "Учебный проект интерфейса «Sunny Studio».",
+    "title": "Devil Archive",
+    "description": "Витрина архива вымышленных дел с карточками и поиском.",
     "category": "landing",
+    "cover": "project-02.svg",
     "technologies": [
       "HTML",
       "CSS",
@@ -26,9 +28,10 @@
   },
   {
     "id": 3,
-    "title": "Island Travel",
-    "description": "Учебный проект интерфейса «Island Travel».",
+    "title": "Tokyo Night Guide",
+    "description": "Путеводитель по ночному Токио с подборками районов.",
     "category": "landing",
+    "cover": "project-03.svg",
     "technologies": [
       "HTML",
       "CSS"
@@ -38,9 +41,10 @@
   },
   {
     "id": 4,
-    "title": "Harbor Cafe",
-    "description": "Учебный проект интерфейса «Harbor Cafe».",
+    "title": "Pochita Cafe",
+    "description": "Сайт уютного кафе с меню и красными акцентами.",
     "category": "landing",
+    "cover": "project-04.svg",
     "technologies": [
       "HTML",
       "CSS",
@@ -51,9 +55,10 @@
   },
   {
     "id": 5,
-    "title": "Book Market",
-    "description": "Учебный проект интерфейса «Book Market».",
+    "title": "Division Bookstore",
+    "description": "Каталог книг и журналов для сотрудников вымышленного отдела.",
     "category": "shop",
+    "cover": "project-05.svg",
     "technologies": [
       "HTML",
       "CSS"
@@ -63,9 +68,10 @@
   },
   {
     "id": 6,
-    "title": "Plant Shop",
-    "description": "Учебный проект интерфейса «Plant Shop».",
+    "title": "Red Ribbon Shop",
+    "description": "Магазин аксессуаров с минималистичными карточками товаров.",
     "category": "shop",
+    "cover": "project-06.svg",
     "technologies": [
       "HTML",
       "CSS",
@@ -76,9 +82,10 @@
   },
   {
     "id": 7,
-    "title": "Coffee Store",
-    "description": "Учебный проект интерфейса «Coffee Store».",
+    "title": "Pochita Goods",
+    "description": "Каталог коллекционных сувениров с тематической навигацией.",
     "category": "shop",
+    "cover": "project-07.svg",
     "technologies": [
       "HTML",
       "CSS"
@@ -88,9 +95,10 @@
   },
   {
     "id": 8,
-    "title": "Gear Store",
-    "description": "Учебный проект интерфейса «Gear Store».",
+    "title": "Night Market",
+    "description": "Витрина товаров ночного рынка с фильтрами по категориям.",
     "category": "shop",
+    "cover": "project-08.svg",
     "technologies": [
       "HTML",
       "CSS",
@@ -101,9 +109,10 @@
   },
   {
     "id": 9,
-    "title": "Task Board",
-    "description": "Учебный проект интерфейса «Task Board».",
+    "title": "Case Notes",
+    "description": "Приложение для заметок по вымышленным делам и поиска записей.",
     "category": "app",
+    "cover": "project-09.svg",
     "technologies": [
       "HTML",
       "CSS"
@@ -113,9 +122,10 @@
   },
   {
     "id": 10,
-    "title": "Weather App",
-    "description": "Учебный проект интерфейса «Weather App».",
+    "title": "Tokyo Dashboard",
+    "description": "Панель с учебными данными о районах Токио и расписании.",
     "category": "app",
+    "cover": "project-10.svg",
     "technologies": [
       "HTML",
       "CSS",
@@ -126,9 +136,10 @@
   },
   {
     "id": 11,
-    "title": "Budget Tracker",
-    "description": "Учебный проект интерфейса «Budget Tracker».",
+    "title": "Contract Tracker",
+    "description": "Интерфейс учёта статусов вымышленных контрактов.",
     "category": "app",
+    "cover": "project-11.svg",
     "technologies": [
       "HTML",
       "CSS"
@@ -138,9 +149,10 @@
   },
   {
     "id": 12,
-    "title": "Study Planner",
-    "description": "Учебный проект интерфейса «Study Planner».",
+    "title": "Division Planner",
+    "description": "Планировщик задач и встреч команды общественной безопасности.",
     "category": "app",
+    "cover": "project-12.svg",
     "technologies": [
       "HTML",
       "CSS",

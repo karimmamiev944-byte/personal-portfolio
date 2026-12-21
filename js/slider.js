@@ -8,7 +8,12 @@ export function initSlider(reviews) {
   section.appendChild(dots);
   function render() {
     const review=reviews[index];
-    box.replaceChildren(element("h3", review.author + " · демо"), element("p", review.text), element("p", "★".repeat(review.rating)));
+    const portrait=document.createElement("img");
+    portrait.src=new URL("../assets/" + review.image, import.meta.url).href;
+    portrait.alt="Портрет персонажа " + review.author;
+    portrait.className="review-portrait";
+    box.replaceChildren(portrait, element("h3", review.author), element("p", review.text),
+      element("p", "★".repeat(review.rating), "review-stars"), element("small", "Персонаж «Человека-бензопилы» · вымышленный отзыв"));
     document.querySelector("#review-count").textContent=(index+1)+" / "+reviews.length;
     dots.replaceChildren();
     reviews.forEach((r,i) => {

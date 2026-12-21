@@ -10,20 +10,26 @@ import {element} from "./dom.js";
 initNavigation();
 initTheme();
 initForm();
-async function loadSite() {
-  const areas=["#skills-list","#services-list","#project-list","#review-box","#faq-list"];
-  areas.forEach(id => document.querySelector(id).replaceChildren(element("p","Загрузка…")));
+async function loadSection(name, selector, render) {
+  const area=document.querySelector(selector);
+  area.replaceChildren(element("p","Загрузка…"));
   try {
-    const [skills,services,projects,reviews,faq]=await Promise.all(["skills","services","projects","reviews","faq"].map(loadData));
-    renderSkills(skills); renderServices(services); initProjects(projects);
-    initSlider(reviews); renderFaq(faq);
+    const data=await loadData(name);
+    if (!data.length) {
+      area.replaceChildren(element("p","Пока нет данных."));
+      return;
+    }
+    area.replaceChildren();
+    render(data);
   } catch (error) {
-    areas.forEach(id => {
-      const retry=element("button","Повторить загрузку");
-      retry.onclick=loadSite;
-      document.querySelector(id).replaceChildren(element("p","Ошибка загрузки данных."),retry);
-    });
+    const retry=element("button","Повторить загрузку");
+    retry.onclick=() => loadSection(name, selector, render);
+    area.replaceChildren(element("p","Ошибка загрузки данных."),retry);
     console.error(error);
   }
 }
-loadSite();
+loadSection("skills", "#skills-list", renderSkills);
+loadSection("services", "#services-list", renderServices);
+loadSection("projects", "#project-list", initProjects);
+loadSection("reviews", "#review-box", initSlider);
+loadSection("faq", "#faq-list", renderFaq);
