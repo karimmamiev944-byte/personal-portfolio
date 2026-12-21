@@ -11,3 +11,7 @@ body.dark{--bg:#172330;--surface:#223345;--ink:#f0f4fa;--muted:#b7c7d7;--accent:
 .emblem img{width:100%;height:auto;display:block}
 .emblem small{color:var(--muted)}
 .project-image{display:block;width:100%;border-radius:8px;margin:10px 0}
+.field-error{color:var(--accent);font-weight:500}
+.field-error:empty{display:none}
+[aria-invalid="true"]{border-color:var(--accent)}
+.card .project-image{margin:0 0 14px;aspect-ratio:3/1;object-fit:cover}
