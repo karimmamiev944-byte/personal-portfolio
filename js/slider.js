@@ -1,7 +1,7 @@
 import {element} from "./dom.js";
 export function initSlider(reviews) {
   if (!reviews.length) return;
-  let index=0, timer;
+  let index=0, timer, paused=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const box=document.querySelector("#review-box");
   const section=document.querySelector("#reviews");
   const dots=element("div", "", "actions");
@@ -19,10 +19,14 @@ export function initSlider(reviews) {
     });
   }
   function move(step) {index=(index+step+reviews.length)%reviews.length; render();}
-  function start() {clearInterval(timer); timer=setInterval(() => move(1), 5000);}
+  function start() {clearInterval(timer); if (!paused) timer=setInterval(() => move(1), 5000);}
   function stop() {clearInterval(timer);}
   document.querySelector("#prev").onclick=() => move(-1);
   document.querySelector("#next").onclick=() => move(1);
+  const pause=document.querySelector("#pause-reviews");
+  function updatePause() {pause.textContent=paused ? "Продолжить" : "Пауза";}
+  pause.onclick=() => {paused=!paused; if (paused) stop(); else start(); updatePause();};
+  updatePause();
   section.addEventListener("mouseenter", stop);
   section.addEventListener("mouseleave", start);
   section.addEventListener("focusin", stop);
